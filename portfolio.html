@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geovanna Sasaki | Portfólio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="light-theme">
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">GS<span class="dot">.</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav-link">Sobre mim</a>
+        <a href="formacao.html" class="nav-link">Formação</a>
+        <a href="portfolio.html" class="nav-link active">Portfólio</a>
+        <a href="contato.html" class="nav-link">Contato</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+        <span class="icon-sun">☀️</span>
+        <span class="icon-moon">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== PAGE HERO ===================== -->
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-inner container">
+        <p class="hero-eyebrow">// projetos desenvolvidos</p>
+        <h1 class="page-title">Meu <em>Portfólio</em></h1>
+      </div>
+    </section>
+
+    <!-- ===================== FILTRO DE PROJETOS ===================== -->
+    <section class="portfolio-section container">
+
+      <!-- Botões de filtro por categoria -->
+      <div class="filter-bar" role="group" aria-label="Filtrar projetos">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="js">JavaScript</button>
+      </div>
+
+      <!-- Grid de projetos -->
+      <div class="projects-grid" id="projectsGrid">
+
+        <!-- ---- Projeto 1: To-Do List ---- -->
+        <!-- Este é o projeto principal fornecido pela aluna -->
+        <article class="project-card" data-category="js web">
+          <div class="project-thumb thumb-todo">
+            <!-- Ícone representativo do projeto -->
+            <span class="thumb-icon">✅</span>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">JavaScript · HTML · CSS</span>
+            <h3>To-Do List</h3>
+            <p>
+              Aplicativo de lista de tarefas desenvolvido com HTML5, CSS3 e
+              JavaScript puro. Permite adicionar, concluir e remover tarefas,
+              com persistência de dados local.
+            </p>
+            <!-- Link para abrir o arquivo do projeto -->
+            <a href="to-do-list-aluno.html" class="btn-outline" target="_blank" rel="noopener">
+              Ver projeto →
+            </a>
+          </div>
+        </article>
+
+        <!-- ---- Projeto 2: Portfólio Pessoal ---- -->
+        <article class="project-card" data-category="web design">
+          <div class="project-thumb thumb-portfolio">
+            <span class="thumb-icon">🎨</span>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">HTML · CSS · JS</span>
+            <h3>Portfólio Pessoal</h3>
+            <p>
+              Este próprio site de portfólio, desenvolvido do zero com HTML5,
+              CSS3 e JavaScript puro, com tema claro/escuro e menu responsivo.
+            </p>
+            <a href="index.html" class="btn-outline">Ver projeto →</a>
+          </div>
+        </article>
+
+        <!-- ---- Projeto 3: Landing Page ---- -->
+        <article class="project-card" data-category="web design">
+          <div class="project-thumb thumb-landing">
+            <span class="thumb-icon">🌐</span>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">HTML · CSS</span>
+            <h3>Landing Page Responsiva</h3>
+            <p>
+              Página de destino com layout responsivo, animações em CSS e
+              foco em conversão. Desenvolvida para praticar design moderno.
+            </p>
+            <span class="btn-outline disabled">Em breve</span>
+          </div>
+        </article>
+
+        <!-- ---- Projeto 4: Calculadora ---- -->
+        <article class="project-card" data-category="js">
+          <div class="project-thumb thumb-calc">
+            <span class="thumb-icon">🧮</span>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">JavaScript</span>
+            <h3>Calculadora Interativa</h3>
+            <p>
+              Calculadora funcional construída com JavaScript puro, com
+              suporte a operações básicas e interface clean.
+            </p>
+            <span class="btn-outline disabled">Em breve</span>
+          </div>
+        </article>
+
+      </div><!-- /projects-grid -->
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <p>© 2025 Geovanna Sasaki · Feito com HTML, CSS &amp; JS puro</p>
+  </footer>
+
+  <div class="modal-overlay" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-box">
+      <p class="modal-icon">✅</p>
+      <h2 id="modalTitle">Mensagem enviada com sucesso!</h2>
+      <p>Entrarei em contato em breve. Obrigada!</p>
+      <button class="btn-primary" id="modalClose">Fechar</button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
